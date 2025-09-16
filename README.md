@@ -17,7 +17,7 @@ Este proyecto es una aplicación web para la gestión de reservas de canchas de 
 
 ## Demo
 
-Podes ver la demo en funcionamiento [aquí]([#](https://facumarcati.github.io/reserva-turnos-futbol-web/))  
+Podes ver la demo en funcionamiento [aquí]((https://facumarcati.github.io/reserva-turnos-futbol-web/))  
 
 ---
 
