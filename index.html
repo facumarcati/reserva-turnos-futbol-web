@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="estilos/estilos.css" />
+    <title>La Rotonda</title>
+  </head>
+  <body>
+    <header>
+      <div class="container-header">
+        <span class="header-option"><a href="index.html">Canchas</a></span>
+        <span class="header-option" id="header-reserve"
+          ><a href="reservas.html">Reservas</a></span
+        >
+      </div>
+    </header>
+
+    <main id="section-main">
+      <section id="section-titles">
+        <div class="container-titles">
+          <h1 class="title" id="main-title">La Rotonda Fútbol 5</h1>
+          <p class="title-description">
+            Disfrutá de nuestras canchas de fútbol 5 en un espacio cómodo y
+            moderno. Reservá online tu turno en segundos.
+          </p>
+        </div>
+      </section>
+
+      <section id="section-field-cards">
+        <div class="container-cards">
+          <div class="card-field">
+            <img
+              class="img-field"
+              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQUxbfE_Y1AJeUdxbvz8BymPA1NacBOtljLg&s"
+              alt="Cancha 1"
+            />
+            <div class="field-description">
+              <h2 class="field-title">Cancha 1</h2>
+              <h3 class="field-subtitle">Pasto sintético - Futbol 5</h3>
+              <h3 class="field-price">$ 30.000</h3>
+              <div>
+                <button class="btn-reserve" id="btn-reserve" data-cancha="1">
+                  Reservar
+                </button>
+              </div>
+            </div>
+          </div>
+          <div class="card-field">
+            <img
+              class="img-field"
+              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQUxbfE_Y1AJeUdxbvz8BymPA1NacBOtljLg&s"
+              alt="Cancha 1"
+            />
+            <div class="field-description">
+              <h2 class="field-title">Cancha 2</h2>
+              <h3 class="field-subtitle">Pasto sintético - Futbol 5</h3>
+              <h3 class="field-price">$ 30.000</h3>
+              <div>
+                <button class="btn-reserve" id="btn-reserve" data-cancha="2">
+                  Reservar
+                </button>
+              </div>
+            </div>
+          </div>
+          <div class="card-field">
+            <img
+              class="img-field"
+              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQUxbfE_Y1AJeUdxbvz8BymPA1NacBOtljLg&s"
+              alt="Cancha 1"
+            />
+            <div class="field-description">
+              <h2 class="field-title">Cancha 3</h2>
+              <h3 class="field-subtitle">Pasto sintético - Futbol 5</h3>
+              <h3 class="field-price">$ 30.000</h3>
+              <div>
+                <button class="btn-reserve" id="btn-reserve" data-cancha="3">
+                  Reservar
+                </button>
+              </div>
+            </div>
+          </div>
+          <div class="card-field">
+            <img
+              class="img-field"
+              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQUxbfE_Y1AJeUdxbvz8BymPA1NacBOtljLg&s"
+              alt="Cancha 1"
+            />
+            <div class="field-description">
+              <h2 class="field-title">Cancha 4</h2>
+              <h3 class="field-subtitle">Pasto sintético - Futbol 5</h3>
+              <h3 class="field-price">$ 30.000</h3>
+              <div>
+                <button class="btn-reserve" id="btn-reserve" data-cancha="4">
+                  Reservar
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="section-reserve-field">
+        <div id="field-schedule"></div>
+      </section>
+
+      <section id="section-form-reserve">
+        <form id="form-reserve" class="container-form">
+          <div class="form-field">
+            <h3>Cancha</h3>
+            <input id="form-fieldID" type="number" disabled />
+          </div>
+          <div class="form-field">
+            <h3>Fecha</h3>
+            <input id="form-date" type="date" disabled />
+          </div>
+          <div class="form-field">
+            <h3>Horario</h3>
+            <input id="form-hour" type="text" disabled />
+          </div>
+          <div class="form-field">
+            <h3>Nombre</h3>
+            <input id="form-name" type="text" required />
+          </div>
+          <div class="form-field">
+            <h3>DNI</h3>
+            <input id="form-dni" type="number" required />
+          </div>
+          <div class="form-field">
+            <h3>Teléfono</h3>
+            <input id="form-phone" type="number" required />
+          </div>
+          <div>
+            <button
+              type="submit"
+              class="btn-reserve-form"
+              id="btn-reserve-form"
+            >
+              Reservar
+            </button>
+          </div>
+        </form>
+      </section>
+
+      <footer>
+        <div class="container-footer">
+          <div class="social-media">
+            <span><i class="fa-solid fa-location-dot"></i></span>
+            <span><i class="fa-brands fa-whatsapp"></i></span>
+            <span><i class="fa-brands fa-instagram"></i></span>
+            <span><i class="fa-solid fa-envelope"></i></span>
+          </div>
+          <div class="rights-reserved">
+            © 2025 | La Rotonda – Todos los derechos reservados.
+          </div>
+        </div>
+      </footer>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
